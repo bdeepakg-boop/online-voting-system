@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Results - Online Voting System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="results">
+  <header class="site-header glass">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+        <span>Online Voting System</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="vote.html">Vote</a></li>
+          <li><a href="results.html" class="active">Results</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container results-section">
+    <h1>Voting Results</h1>
+    <div id="resultsList" class="results-list glass"></div>
+    <div class="chart-wrap glass">
+      <canvas id="resultsChart"></canvas>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
